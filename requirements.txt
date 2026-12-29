@@ -1,0 +1,7 @@
+Flask
+Werkzeug
+pypdf
+python-docx
+scikit-learn
+gunicorn
+google-genai
